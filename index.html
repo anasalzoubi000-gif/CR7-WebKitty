@@ -59,6 +59,50 @@
             }
         }
     </script>
+ 
+<style id="cr7-premium-theme">
+:root{--cr7-navy:#030d20;--cr7-panel:#09182d;--cr7-gold:#f4bd00;--cr7-white:#f7f8fb}
+html,body{background:var(--cr7-navy)!important;color:var(--cr7-white)!important}
+body{background-image:radial-gradient(circle at 8% 42%,rgba(12,55,105,.22),transparent 28%),linear-gradient(145deg,#020817,#07152b 58%,#020817)!important}
+.mainContainer{background:transparent!important}
+#initial-screen{height:auto!important;min-height:100vh!important;justify-content:flex-start!important;padding:82px 18px 24px!important;gap:0!important;background:transparent!important}
+#initial-screen>header{top:14px!important;left:14px!important;right:14px!important;max-width:none!important;width:auto!important;padding:10px 12px!important;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(4,15,32,.92);box-shadow:0 8px 26px rgba(0,0,0,.25)}
+#initial-screen>header>div{display:flex;gap:6px}
+#initial-screen>header button,#updateCache{background:#0d1b30!important;border:1px solid rgba(255,255,255,.12);border-radius:10px!important}
+.cr7-brand-title{font-size:42px;font-weight:900;letter-spacing:5px;text-align:center;line-height:1;color:#fff;margin:4px 0 8px;text-shadow:0 2px 18px rgba(255,255,255,.12)}
+.cr7-brand-subtitle{font-size:17px;font-weight:700;text-align:center;color:#f2f3f7;margin-bottom:14px}
+.cr7-badge-wrap{width:100%;display:flex;justify-content:center;align-items:center;margin:0 auto 12px;padding:0 8px}
+.cr7-main-badge{display:block;width:min(82vw,390px)!important;height:auto!important;max-height:none!important;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,.42))}
+.cr7-welcome{width:min(100%,520px);margin:0 auto 18px;padding:16px 18px;text-align:center;background:linear-gradient(145deg,rgba(12,28,50,.96),rgba(6,17,34,.96));border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.cr7-welcome h2{font-size:21px;font-weight:800;color:var(--cr7-gold);margin-bottom:7px}
+.cr7-welcome p{font-size:15px;line-height:1.8;color:#f3f5f8}
+#pslogo{margin:0 auto 12px!important}
+#ps-logo-container{padding:12px!important;background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.12)}
+#ps-logo{width:54px!important;height:54px!important;fill:var(--cr7-gold)!important}
+#click-to-start-text{color:#e8edf5!important;text-align:center;font-weight:700}
+#choosejb-initial{width:min(100%,560px)!important;margin:8px auto 24px!important;padding:18px!important;background:linear-gradient(145deg,#0c1b31,#071326)!important;border:1px solid rgba(255,255,255,.15);border-radius:18px!important;box-shadow:0 14px 32px rgba(0,0,0,.28)!important}
+#choosejb-initial h3{color:#fff!important;font-size:20px!important}
+#choosejb-initial>div{gap:10px!important}
+#choosejb-initial label{flex:1 1 100%!important;width:100%!important;min-height:62px;padding:14px 16px!important;margin:0!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:14px!important;background:linear-gradient(110deg,#0d1d35,#07152a)!important;box-shadow:none!important}
+#choosejb-initial label span{color:var(--cr7-gold)!important;font-size:19px!important}
+#choosejb-initial input[type=radio]{accent-color:var(--cr7-gold)!important}
+.cr7-bottom-nav{width:100%;max-width:620px;margin:8px auto 0;display:flex;justify-content:space-around;align-items:center;gap:8px;padding:12px 6px;background:rgba(8,22,42,.96);border:1px solid rgba(255,255,255,.13);border-radius:16px}
+.cr7-bottom-nav a,.cr7-bottom-nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:#e8edf5;text-decoration:none;font-size:13px;font-weight:700;padding:5px;background:none;border:0}
+.cr7-bottom-nav span{font-size:24px;line-height:1;color:var(--cr7-gold)}
+#scrollDown{display:none!important}
+#exploit-main-screen{background:transparent!important;padding:12px!important}
+#exploitContainer{gap:14px!important}
+#exploit-status-panel,#payloadsSection{background:linear-gradient(145deg,#0b1b31,#061326)!important;border:1px solid rgba(255,255,255,.12);border-radius:18px!important}
+#exploit-status-panel h2,#payloadsSection h2{color:#fff!important}
+#exploitRun{background:#c99b00!important;color:#071326!important;font-weight:800}
+#exploitRun span{color:#071326!important}
+.tabs{background:#09182d!important}
+#default-tab-content,#tools,#homebrew,#linux,#advanced,#custom{background:#08172b!important}
+#default-tab button{color:#e9edf5!important}
+#default-tab button[aria-selected=true]{color:var(--cr7-gold)!important;border-color:var(--cr7-gold)!important}
+@media(min-width:640px){#choosejb-initial>div{flex-direction:row!important}#choosejb-initial label{flex:1 1 0!important}}
+@media(max-width:430px){.cr7-brand-title{font-size:36px}.cr7-brand-subtitle{font-size:15px}.cr7-main-badge{width:min(88vw,350px)!important}.cr7-welcome{padding:13px}.cr7-welcome h2{font-size:19px}}
+</style>
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -109,8 +153,15 @@
             </header>
 
             <!-- CR7 shop badge -->
-            <div class="w-full flex items-center justify-center mt-16 mb-6 px-4">
-                <img src="./cr7-badge.jpg?v=3" alt="CR7 - أنس الزعبي - 0789996390" style="width:220px;height:220px;object-fit:contain;display:block;" onerror="this.style.display='none'">
+            <div class="cr7-brand-title">CR7</div>
+            <div class="cr7-brand-subtitle">أدوات الجيلبريك لأجهزة بلايستيشن 4</div>
+            <div class="cr7-badge-wrap">
+                <img src="./cr7-badge.jpg?v=4" alt="CR7 - أنس الزعبي - 0789996390" class="cr7-main-badge" onerror="this.style.display='none'">
+            </div>
+            <div class="cr7-welcome">
+                <h2>مرحباً بك في موقع CR7</h2>
+                <p>هنا تجد أحدث أدوات الجيلبريك لأجهزة PS4</p>
+                <p>اختر ما يناسب جهازك وابدأ التجربة!</p>
             </div>
 
             <!-- PS Button -->
@@ -170,6 +221,12 @@
                     </label>
                 </div>
             </div>
+
+            <nav class="cr7-bottom-nav" aria-label="التنقل الرئيسي">
+                <a href="#initial-screen" class="active"><span>⌂</span>الرئيسية</a>
+                <a href="#exploit-main-screen"><span>🎮</span>أدوات الجيلبريك</a>
+                <button type="button" onclick="aboutPopup()"><span>ⓘ</span>حول الموقع</button>
+            </nav>
 
             <!-- Scroll Down Icon -->
             <button id="scrollDown" class="absolute bottom-10 cursor-pointer"
