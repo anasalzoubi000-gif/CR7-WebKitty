@@ -958,3 +958,36 @@ html[dir="rtl"] #autoJbTimer {
     flex-wrap: wrap;
     justify-content: center;
 }
+
+/* CR7 navy / white / gold visual refresh */
+:root{--cr7-navy:#030d20;--cr7-panel:#09182d;--cr7-gold:#f4bd00}
+html,body{background:#030d20!important;color:#f7f8fb!important}
+body{background-image:radial-gradient(circle at 8% 42%,rgba(12,55,105,.22),transparent 28%),linear-gradient(145deg,#020817,#07152b 58%,#020817)!important}
+#initial-screen{height:auto!important;min-height:100vh!important;justify-content:flex-start!important;padding:82px 18px 24px!important}
+#initial-screen>header{top:14px!important;left:14px!important;right:14px!important;max-width:none!important;width:auto!important;padding:10px 12px!important;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(4,15,32,.92)}
+#initial-screen>header>div{display:flex;gap:6px}
+#initial-screen>header button,#updateCache{background:#0d1b30!important;border:1px solid rgba(255,255,255,.12);border-radius:10px!important}
+#initial-screen:before{content:"CR7";display:block;text-align:center;font-size:42px;font-weight:900;letter-spacing:5px;color:#fff;margin:4px 0 8px}
+#initial-screen:after{content:"أدوات الجيلبريك لأجهزة بلايستيشن 4";display:block;text-align:center;font-size:17px;font-weight:700;color:#f2f3f7;margin:0 auto 12px}
+#initial-screen>div:has(img[src*="cr7-badge"]){width:100%;display:flex;justify-content:center;align-items:center;margin:0 auto 14px!important;padding:0 8px!important}
+#initial-screen img[src*="cr7-badge"]{display:block;width:min(88vw,390px)!important;height:auto!important;max-height:none!important;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(0,0,0,.42))}
+#pslogo{margin:0 auto 12px!important}
+#ps-logo-container{padding:12px!important;background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.12)}
+#ps-logo{width:54px!important;height:54px!important;fill:var(--cr7-gold)!important}
+#click-to-start-text{color:#e8edf5!important;text-align:center;font-weight:700}
+#choosejb-initial{width:min(100%,560px)!important;margin:8px auto 24px!important;padding:18px!important;background:linear-gradient(145deg,#0c1b31,#071326)!important;border:1px solid rgba(255,255,255,.15);border-radius:18px!important;box-shadow:0 14px 32px rgba(0,0,0,.28)!important}
+#choosejb-initial h3{color:#fff!important;font-size:20px!important}
+#choosejb-initial label{flex:1 1 100%!important;width:100%!important;min-height:62px;padding:14px 16px!important;margin:0 0 10px!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:14px!important;background:linear-gradient(110deg,#0d1d35,#07152a)!important;box-shadow:none!important}
+#choosejb-initial label span{color:var(--cr7-gold)!important;font-size:19px!important}
+#choosejb-initial input[type=radio]{accent-color:var(--cr7-gold)!important}
+#exploit-main-screen{background:transparent!important;padding:12px!important}
+#exploitContainer{gap:14px!important}
+#exploit-status-panel,#payloadsSection{background:linear-gradient(145deg,#0b1b31,#061326)!important;border:1px solid rgba(255,255,255,.12);border-radius:18px!important}
+#exploit-status-panel h2,#payloadsSection h2{color:#fff!important}
+#exploitRun{background:#c99b00!important;color:#071326!important;font-weight:800}
+#exploitRun span{color:#071326!important}
+.tabs,#default-tab-content,#tools,#homebrew,#linux,#advanced,#custom{background:#08172b!important}
+#default-tab button{color:#e9edf5!important}
+#default-tab button[aria-selected=true]{color:var(--cr7-gold)!important;border-color:var(--cr7-gold)!important}
+@media(min-width:640px){#choosejb-initial>div{flex-direction:row!important}#choosejb-initial label{flex:1 1 0!important}}
+@media(max-width:430px){#initial-screen:before{font-size:36px}#initial-screen:after{font-size:15px}#initial-screen img[src*="cr7-badge"]{width:min(90vw,350px)!important}}
