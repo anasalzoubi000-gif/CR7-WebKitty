@@ -991,3 +991,10 @@ body{background-image:radial-gradient(circle at 8% 42%,rgba(12,55,105,.22),trans
 #default-tab button[aria-selected=true]{color:var(--cr7-gold)!important;border-color:var(--cr7-gold)!important}
 @media(min-width:640px){#choosejb-initial>div{flex-direction:row!important}#choosejb-initial label{flex:1 1 0!important}}
 @media(max-width:430px){#initial-screen:before{font-size:36px}#initial-screen:after{font-size:15px}#initial-screen img[src*="cr7-badge"]{width:min(90vw,350px)!important}}
+
+
+/* CR7 layout compatibility refinements */
+#initial-screen:before{content:"CR7\A أدوات الجيلبريك لأجهزة بلايستيشن 4"!important;white-space:pre-line!important;line-height:1.45!important}
+#initial-screen:after{display:none!important}
+#initial-screen>div.flex.items-center.justify-center{width:100%!important;display:flex!important;justify-content:center!important;align-items:center!important;margin:0 auto 14px!important;padding:0 8px!important}
+#initial-screen>div.flex.items-center.justify-center img[src*="cr7-badge"]{width:min(88vw,390px)!important;height:auto!important;max-height:none!important}
